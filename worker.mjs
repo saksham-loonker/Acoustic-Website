@@ -1,9 +1,9 @@
 const windowsRelease = {
-  version: "0.8.2-beta.7",
-  filename: "Acoustic-Desktop-App-setup-0.8.2-beta.7.exe",
-  bytes: 263278167,
-  sha256: "e9e385ee2740fb44f9d20efc85e458c6ab90c6b2191aa5017ee034a418aabd27",
-  assetId: 774790707,
+  version: "0.8.2-beta.8",
+  filename: "Acoustic-Desktop-App-setup-0.8.2-beta.8.exe",
+  bytes: 263282699,
+  sha256: "8132ab2944e4ee0494365e371c6baaee5f4eacdc2778211e688ae64a924b4e4a",
+  assetId: 851047043,
 };
 const neurodivergentRelease = {
   filename: "Acoustic-Desktop-App-offline-setup-0.9.3.exe",
