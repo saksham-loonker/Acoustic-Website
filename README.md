@@ -35,7 +35,7 @@ Netlify can also publish the repository root using `netlify.toml`.
 
 ## Windows desktop apps
 
-The homepage offers [Acoustic Neurodivergent 0.9.3](https://acoustic.acst.workers.dev/#windows-neurodivergent) (`3976f22`) and Managed Beta 8 (`0.8.2-beta.8`, `238531d`). The `windows-neurodivergent` Supabase Edge Function records names and normalized email addresses in `public.neurodivergent_mailing_list` and issues a 45-minute download ticket. Repeat signups get a new ticket and retain the original name. Only the managed beta issues an app activation code.
+The homepage offers [Acoustic Neurodivergent 0.9.4](https://acoustic.acst.workers.dev/#windows-neurodivergent) (`e52078c`) and Managed Beta 8 (`0.8.2-beta.8`, `238531d`). The `windows-neurodivergent` Supabase Edge Function records names and normalized email addresses in `public.neurodivergent_mailing_list` and issues a 45-minute download ticket. Repeat signups get a new ticket and retain the original name. Only the managed beta issues an app activation code.
 
 Build the Neurodivergent installer with `npm run desktop:installer -- --offline-pilot` on Windows x64. Upload the verified `.exe` to a prerelease in the private `Acoustic-Windows-Installers` repository. Update `neurodivergentRelease` in `worker.mjs` with the filename, byte count, and numeric GitHub asset ID. Update the version and checksum in the site and verify the complete download after deployment.
 

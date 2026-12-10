@@ -6,9 +6,9 @@ const windowsRelease = {
   assetId: 851047043,
 };
 const neurodivergentRelease = {
-  filename: "Acoustic-Desktop-App-offline-setup-0.9.3.exe",
-  bytes: 263005865,
-  assetId: 787163658,
+  filename: "Acoustic-Desktop-App-offline-setup-0.9.4.exe",
+  bytes: 263008083,
+  assetId: 858646842,
 };
 const installerReleases = new Map([
   ["/windows-installer", windowsRelease],
